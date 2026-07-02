@@ -1,0 +1,263 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="About Ramkumar R — CSE Engineer, AI enthusiast, Spring Boot developer."/>
+  <title>About | Ramkumar R</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <script src="data/config.js"></script>
+</head>
+<body>
+<div id="scroll-bar"></div>
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+<canvas id="particle-canvas"></canvas>
+
+<div class="pw">
+
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a href="index.html" class="brand">RR</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" data-page-link>Home</a>
+        <a href="about.html" data-page-link>About</a>
+        <a href="services.html" data-page-link>Services</a>
+        <a href="projects.html" data-page-link>Projects</a>
+        <a href="contact.html" data-page-link>Contact</a>
+      </nav>
+      <div class="nav-end">
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <div class="container">
+        <p class="label sr">About Me</p>
+        <h1 class="sr delay-1">Founder of <img src="images/craveup-logo.svg" alt="CraveUp" class="craveup-logo" style="height:clamp(2rem,4vw,3.2rem);vertical-align:middle;margin-left:.3rem"></h1>
+        <p class="sr delay-2">Entrepreneur and digital studio owner building smart websites, AI automation, and bold branding for Indian businesses.</p>
+      </div>
+    </div>
+
+    <!-- BIO + SNAPSHOT -->
+    <section class="section" style="padding-top:2rem">
+      <div class="container two-col">
+        <!-- LEFT: Bio -->
+        <div>
+          <p class="label sr">My Story</p>
+          <h2 class="sec-title sr">Building Digital India, One Business at a Time</h2>
+          <p class="sr delay-1" style="color:var(--muted);font-size:1.02rem;line-height:1.85;margin-bottom:1.5rem">
+            I'm Ramkumar R — the founder and owner of <strong style="color:var(--text)">CraveUp</strong>, India's modern digital studio. I started CraveUp with a clear mission: to give Indian businesses access to world-class websites, intelligent automation, and powerful branding at honest prices.
+          </p>
+          <p class="sr delay-2" style="color:var(--muted);font-size:1.02rem;line-height:1.85;margin-bottom:2rem">
+            With a Computer Science Engineering background and deep expertise in AI, web development, and backend systems, I personally lead every client project — ensuring quality, speed, and real business results.
+          </p>
+          <h3 class="sr delay-2" style="font-size:1rem;font-weight:800;margin-bottom:1rem;color:var(--text-2)">What I Focus On</h3>
+          <div class="hl-list">
+            <div class="hl-item sr delay-1">
+              <span class="hl-ico">🌐</span>
+              <div class="hl-txt">
+                <strong>Web Development</strong>
+                Lightning-fast websites on Next.js &amp; React, optimised for mobile and Google
+              </div>
+            </div>
+            <div class="hl-item sr delay-2">
+              <span class="hl-ico">🤖</span>
+              <div class="hl-txt">
+                <strong>AI Automation &amp; Chatbots</strong>
+                WhatsApp bots, AI agents, CRM integrations — running your business on autopilot
+              </div>
+            </div>
+            <div class="hl-item sr delay-3">
+              <span class="hl-ico">🎨</span>
+              <div class="hl-txt">
+                <strong>Branding &amp; Social Media</strong>
+                Logos, brand kits, social creatives, and growth strategies across Instagram &amp; Facebook
+              </div>
+            </div>
+            <div class="hl-item sr delay-4">
+              <span class="hl-ico">📈</span>
+              <div class="hl-txt">
+                <strong>SEO &amp; Digital Marketing</strong>
+                Page 1 Google rankings, qualified traffic, and trackable ad spend ROI
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Snapshot card -->
+        <div class="g-card sr-r">
+          <h3 style="font-size:1.1rem;font-weight:800;margin-bottom:1.5rem;display:flex;align-items:center;gap:.6rem"><img src="images/craveup-logo.svg" alt="CraveUp" class="craveup-logo" style="height:22px"> at a Glance</h3>
+          <div class="m-grid">
+            <div class="m-box">
+              <strong>150+</strong>
+              <span>Clients Served</span>
+            </div>
+            <div class="m-box">
+              <strong>98%</strong>
+              <span>Satisfaction</span>
+            </div>
+            <div class="m-box">
+              <strong>5★</strong>
+              <span>Avg Rating</span>
+            </div>
+          </div>
+          <div style="margin-top:2rem">
+            <div style="display:flex;flex-direction:column;gap:.75rem">
+              <div style="display:flex;justify-content:space-between;font-size:.88rem;color:var(--muted);padding:.75rem 0;border-bottom:1px solid var(--border-2)">
+                <span>🏢 Studio</span><span style="color:var(--text);font-weight:700">CraveUp Digital</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:.88rem;color:var(--muted);padding:.75rem 0;border-bottom:1px solid var(--border-2)">
+                <span>📍 Location</span><span style="color:var(--text);font-weight:600">Cuddalore, Tamil Nadu</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:.88rem;color:var(--muted);padding:.75rem 0;border-bottom:1px solid var(--border-2)">
+                <span>🌐 Website</span><a href="https://crave-up.vercel.app/" target="_blank" rel="noopener" style="color:var(--accent-2);font-weight:600">crave-up.vercel.app</a>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:.88rem;color:var(--muted);padding:.75rem 0">
+                <span>📧 Email</span><span style="color:var(--accent-2);font-weight:600;font-size:.82rem">support@craveup.com</span>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:1.8rem;display:flex;gap:.75rem;flex-wrap:wrap">
+            <a href="https://crave-up.vercel.app/" class="soc-btn" target="_blank" rel="noopener"><img src="images/craveup-logo.svg" alt="CraveUp" class="craveup-logo"> CraveUp</a>
+            <a href="https://instagram.com/craveup.co" class="soc-btn" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18"><defs><radialGradient id="ig1" cx="30%" cy="107%" r="150%"><stop offset="0%" stop-color="#fdf497"/><stop offset="5%" stop-color="#fdf497"/><stop offset="45%" stop-color="#fd5949"/><stop offset="60%" stop-color="#d6249f"/><stop offset="90%" stop-color="#285AEB"/></radialGradient></defs><path fill="url(#ig1)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg> Instagram</a>
+            <a href="https://wa.me/919942437896" class="soc-btn" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18"><path fill="#25d366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS: Tech used at CraveUp -->
+    <section class="section">
+      <div class="container">
+        <p class="label sr">Tech Stack</p>
+        <h2 class="sec-title sr">Technologies We Build With</h2>
+        <p class="sec-intro sr">The tools and platforms powering every CraveUp project.</p>
+        <div class="sk-grid">
+          <div class="sk-pill sr delay-1"><span class="sk-ico">⚡</span>Next.js</div>
+          <div class="sk-pill sr delay-1"><span class="sk-ico">⚛️</span>React</div>
+          <div class="sk-pill sr delay-2"><span class="sk-ico">🎨</span>Tailwind CSS</div>
+          <div class="sk-pill sr delay-2"><span class="sk-ico">🤖</span>AI Agents</div>
+          <div class="sk-pill sr delay-3"><span class="sk-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="26" height="26" fill="white"><path d="M16 3C9.373 3 4 8.373 4 15c0 2.385.668 4.61 1.832 6.502L4 29l7.752-1.807A12.94 12.94 0 0 0 16 28c6.627 0 12-5.373 12-12S22.627 3 16 3zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10a10.02 10.02 0 0 1-5.145-1.426l-.364-.22-4.606 1.074 1.105-4.503-.237-.373A9.96 9.96 0 0 1 6 15c0-5.523 4.477-10 10-10zm-3.08 5.5c-.22 0-.575.082-.877.406-.303.325-1.156 1.13-1.156 2.756s1.183 3.197 1.348 3.418c.165.22 2.31 3.67 5.68 5.002 2.8 1.102 3.37.883 3.977.828.606-.055 1.953-.8 2.228-1.572.275-.77.275-1.43.193-1.57-.083-.138-.303-.22-.632-.385-.33-.165-1.953-.963-2.256-1.073-.303-.11-.524-.165-.744.165-.22.33-.854 1.073-1.046 1.293-.193.22-.385.248-.715.083-.33-.165-1.392-.513-2.652-1.636-1.01-.9-1.694-2.01-1.887-2.34-.193-.33-.02-.508.145-.672.148-.147.33-.386.495-.578.165-.193.22-.33.33-.55.11-.22.055-.413-.027-.578-.083-.165-.744-1.794-1.02-2.453-.26-.626-.526-.543-.744-.553-.19-.009-.41-.011-.63-.011z"/></svg></span>WhatsApp API</div>
+          <div class="sk-pill sr delay-3"><span class="sk-ico">🔌</span>REST APIs</div>
+          <div class="sk-pill sr delay-1"><span class="sk-ico">🗄️</span>Supabase</div>
+          <div class="sk-pill sr delay-2"><span class="sk-ico">☕</span>Spring Boot</div>
+          <div class="sk-pill sr delay-3"><span class="sk-ico">🐍</span>Python</div>
+          <div class="sk-pill sr delay-1"><span class="sk-ico">📈</span>SEO / Ads</div>
+          <div class="sk-pill sr delay-2"><span class="sk-ico">🎯</span>Figma</div>
+          <div class="sk-pill sr delay-3"><span class="sk-ico">☁️</span>Vercel</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES OVERVIEW -->
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <p class="label sr">What We Offer</p>
+          <h2 class="sec-title sr">CraveUp Services</h2>
+          <div class="timeline" style="margin-top:2.5rem">
+            <div class="tl-item sr delay-1">
+              <span class="tl-year">Service 01</span>
+              <h4>Website Design &amp; Development</h4>
+              <p>Custom responsive websites — Starter from ₹4,999 · Growth ₹12,999 · Pro ₹24,999</p>
+            </div>
+            <div class="tl-item sr delay-2">
+              <span class="tl-year">Service 02</span>
+              <h4>Business Automation</h4>
+              <p>WhatsApp bots, lead capture, CRM integrations — run your operations on autopilot</p>
+            </div>
+            <div class="tl-item sr delay-3">
+              <span class="tl-year">Service 03</span>
+              <h4>Branding &amp; Social Media</h4>
+              <p>Logos, brand kits, social creatives, and 30-post monthly social media management</p>
+            </div>
+            <div class="tl-item sr delay-4">
+              <span class="tl-year">Service 04</span>
+              <h4>SEO &amp; AI Chatbots</h4>
+              <p>Page 1 rankings, Google Ads, and 24/7 AI chatbots trained on your business</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Client Results -->
+        <div>
+          <p class="label sr">Results</p>
+          <h2 class="sec-title sr">Client Outcomes</h2>
+          <div class="cert-grid" style="grid-template-columns:1fr;margin-top:2.5rem">
+            <div class="cert-card sr delay-1">
+              <div class="cert-ico">🏆</div>
+              <div class="cert-info">
+                <strong>Orders Doubled in 1 Month</strong>
+                <span>Sharma Boutique — website rebuild in 7 days</span>
+              </div>
+            </div>
+            <div class="cert-card sr delay-2">
+              <div class="cert-ico">⚡</div>
+              <div class="cert-info">
+                <strong>4 Hours Saved Daily</strong>
+                <span>MehTech Solutions — WhatsApp automation</span>
+              </div>
+            </div>
+            <div class="cert-card sr delay-3">
+              <div class="cert-ico">📈</div>
+              <div class="cert-info">
+                <strong>Page 1 Google in 6 Weeks</strong>
+                <span>VP Enterprises — SEO campaign</span>
+              </div>
+            </div>
+            <div class="cert-card sr delay-4">
+              <div class="cert-ico">🤖</div>
+              <div class="cert-info">
+                <strong>80% Enquiries Automated</strong>
+                <span>EduStart Academy — AI chatbot</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-strip sr">
+          <p class="label" style="justify-content:center">Work With Us</p>
+          <h2 class="sec-title">Let's Grow Your Business</h2>
+          <p>CraveUp delivers world-class digital solutions for Indian businesses. Let's talk about your project.</p>
+          <div class="cta-btns">
+            <a <img src="images/craveup-logo.svg" alt="CraveUp" class="craveup-logo" style="height:20px;vertical-align:middle"> &nbsp;Visit CraveUp →</a>
+            <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span class="footer-brand">Ramkumar R</span>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">© <span data-year></span> Ramkumar R. All rights reserved.</p>
+    </div>
+  </footer>
+
+</div>
+
+<a class="wa-float" href="https://wa.me/919942437896?text=Hi%2C+I+saw+your+portfolio!" target="_blank" rel="noopener" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+<button class="btt" id="btt" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
